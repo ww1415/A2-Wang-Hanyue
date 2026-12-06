@@ -1,0 +1,10 @@
+# Compiled output (regenerated on build, not submitted)
+out/
+*.class
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.iml
+.idea/
+.vscode/
